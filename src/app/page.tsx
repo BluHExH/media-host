@@ -106,7 +106,7 @@ export default function HomePage() {
             )}
             <button
               type="button"
-              className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[rgba(15,76,129,0.15)] bg-white/70 text-sm font-semibold sm:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-[rgba(15,76,129,0.15)] bg-white/70 text-sm font-semibold md:hidden"
               style={{ color: "#0F4C81" }}
               aria-expanded={menuOpen}
               aria-label="Toggle menu"
@@ -114,7 +114,7 @@ export default function HomePage() {
             >
               {menuOpen ? "✕" : "☰"}
             </button>
-            <nav className="hidden items-center gap-1 sm:flex sm:gap-2">
+            <nav className="hidden items-center gap-1 md:flex md:gap-2">
               <Link href="/tools/remove-bg" className="rounded-full px-3 py-2 text-sm font-medium transition hover:bg-white/50" style={{ color: "#0F4C81" }}>Remove BG</Link>
               <Link href="/tools/upscale" className="rounded-full px-3 py-2 text-sm font-medium transition hover:bg-white/50" style={{ color: "#5b4bb4" }}>Upscale</Link>
               <Link href="/library" className="rounded-full px-3 py-2 text-sm transition hover:bg-white/50" style={{ color: "#5a6f82" }}>Library</Link>
@@ -127,7 +127,7 @@ export default function HomePage() {
           </div>
         </div>
         {menuOpen && (
-          <div className="border-t border-white/60 bg-white/95 px-4 py-3 shadow-lg backdrop-blur-md sm:hidden">
+          <div className="border-t border-white/60 bg-white/95 px-4 py-3 shadow-lg backdrop-blur-md md:hidden">
             <nav className="flex flex-col gap-1">
               <Link href="/tools/remove-bg" className="rounded-xl px-3 py-2.5 text-sm font-medium hover:bg-white" style={{ color: "#0F4C81" }} onClick={() => setMenuOpen(false)}>Remove BG</Link>
               <Link href="/tools/upscale" className="rounded-xl px-3 py-2.5 text-sm font-medium hover:bg-white" style={{ color: "#5b4bb4" }} onClick={() => setMenuOpen(false)}>Upscale</Link>
